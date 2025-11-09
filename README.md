@@ -93,7 +93,7 @@ src/
 
 1. **Clone the repository**
    ```bash
-   git clone 
+   git clone https://github.com/Utkrisht2/EZ_Assignment.git
    cd EZ_ASSIGNMENT-main
    ```
 
